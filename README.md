@@ -46,7 +46,7 @@ Ambiente: Cloudflare Pages. Endereço: https://proto-mais.pages.dev. O repositó
 
 ## Validação e responsabilidade
 
-O projeto permanece privado enquanto aguarda validação clínica e autorização para divulgação. Os créditos da adaptação clínica e as referências presentes nos materiais devem ser preservados. O conteúdo clínico, marcas institucionais e materiais de terceiros não são automaticamente licenciados para redistribuição ou uso comercial. O software não calcula doses, não prescreve e não registra pacientes.
+O projeto o aguarda validação clínica e autorização para divulgação. Os créditos da adaptação clínica e as referências presentes nos materiais devem ser preservados. O conteúdo clínico, marcas institucionais e materiais de terceiros não são automaticamente licenciados para redistribuição ou uso comercial. O software não calcula doses, não prescreve e não registra pacientes.
 
 ## Portfólio
 
