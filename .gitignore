@@ -1,0 +1,17 @@
+# Arquivos locais e ferramentas
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.log
+.wrangler/
+.tmp/
+tmp/
+dist/
